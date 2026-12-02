@@ -24,7 +24,7 @@ Now that we have the boring part out of the way, here are a few facts about me:
 - I was the co-captain of an improv comedy team during my freshman year of
   college
 - I am a sabre fencer, and I was the sabre captain of the UCSC fencing club
-during my senior year.
+during my senior year
 - I have a dog called Loki (feel free to contact me for cute pictures)
 - ~~I'm afraid of spiders~~ I have a healthy respect for spiders
 
